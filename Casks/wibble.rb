@@ -1,6 +1,6 @@
 cask "wibble" do
-  version "0.1.4"
-  sha256 "f50880731fadac90ff10e6543d4839b629c8f2798c25f34bb8b17b9b3816cac7"
+  version "0.1.6"
+  sha256 "1604e6f0abe383583df1be4d4e2e2d3ece9bca75a025b1803e43c68699b986bc"
 
   url "https://wibble.pet/dl/Wibble-#{version}.dmg"
   name "Wibble"
@@ -30,5 +30,6 @@ cask "wibble" do
     "~/Library/Logs/Wibble",
     "~/Library/Preferences/pet.wibble.app.plist",
     "~/Library/Saved Application State/pet.wibble.app.savedState",
+    "~/.local/share/wibble",
   ]
 end
