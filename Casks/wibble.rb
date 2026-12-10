@@ -1,6 +1,6 @@
 cask "wibble" do
-  version "0.1.6"
-  sha256 "1604e6f0abe383583df1be4d4e2e2d3ece9bca75a025b1803e43c68699b986bc"
+  version "0.1.7"
+  sha256 "473a189bdf5b9f8c21945b8565ad26dd0c57d8206808fc6913139f4e6898adc5"
 
   url "https://wibble.pet/dl/Wibble-#{version}.dmg"
   name "Wibble"
